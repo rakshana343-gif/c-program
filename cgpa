@@ -1,0 +1,10 @@
+#include<stdio.h>
+void main()
+{
+    int age;
+    float cgpa;
+    char grade;
+    printf("Enter age,cgpa,grade");
+    scanf("%d %f,%c,&age,&cgpa,&grade");
+    printf("age=%d,cgpa=%f,grade=%c,age,cgpa,grade");
+}
